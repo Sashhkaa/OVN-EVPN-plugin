@@ -2,6 +2,7 @@
  * Copyright (c) 2025 Canonical, Ltd.
  * Copyright (c) 2025, STACKIT GmbH & Co. KG
  * Copyright (c) 2025, Red Hat, Inc.
+ * Copyright (c) 2026, K2 Cloud
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
